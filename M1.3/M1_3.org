@@ -1,0 +1,106 @@
+#+title: M1.3 BBox Literacy Narrative Topic Choice Assignment
+#+author: Mads Albrecht
+#+ODT_STYLES_FILE: "../test.odt"
+
+* The Rhetorical Situation
+
+** Author
+
+*** Examples
+- Student in this class?
+- Member of a specific family?
+- Part of a particular cultural group?
+- Person who loves a certain literacy?
+
+*** Decision
+Myself as my own individual
+
+** Message
+
+*** Examples
+- Significance of a particular literacy?
+- Meaning of a given literacy in my life?
+
+*** Decision
+The meaningfulness of journaling
+
+** Audience
+
+*** Examples
+- My class community?
+- My instructor?
+- Will I want to share this narrative with others outside of class? If so,
+  with whom?
+- How will I shape my language to communicate with these audiences?
+
+*** Decision
+My Instructor
+
+** Purpose
+
+*** Examples
+- Informing readers about a specific literacy or about my community partner?
+- Persuading readers to see a literacy or my community partner differently?
+- Entertaining readers?
+- Reflecting on a deeper meaning of a literacy or literacy experience?
+
+*** Decision
+Reflection
+
+** Means
+
+*** Examples
+- May I include visual elements, and do I want to do so?
+- Should my drafts and final submission be printed or submitted
+  electronically?
+- What program should I use to create the document (Microsoft Word, for
+  example)? 
+- How and when will I submit drafts in progress and the final draft?
+
+*** Decision
+Will likely organize my thoughts in Emacs, then write essay in LibreOffice
+
+** Context
+
+*** Examples
+- What is happening right now in my city, county, state, area, or nation or
+  the world that relates to this narrative?
+- Have any new literacies appeared recently that relate to my narrative?
+- Does anything about my college or university connect with this piece of
+  writing?
+
+*** Decision
+Jury is still out on that one
+
+** Culture
+
+*** Examples
+- How will I negotiate between my identity and communication style and the
+  expectations of others? 
+
+*** Decision
+Very carefully
+
+* Potential Topic Choices
+- My experience with journaling and recording my thoughts :: Writing
+- My experience with Oral Communication @ STLCC :: Education
+
+* Journaling
+
+Started journaling December 2025 with Obsidian. I had been feeling some strong
+feelings about various aspects of my life and questions about my identity. I
+still have many feelings and questions, but journaling has Helped me "name it
+to tame it." I still get my thoughts out, but usually through speaking. There
+are some times when I do prefer writing over speaking (usually when I need to
+keep track of thoughts for long periods of time). I've been using Emacs Org
+Mode recently (I'm using it to write this document right now) and it's very
+nice to use, so I may write more with Emacs.
+
+* Oral Comms.
+
+Done in Spring 2026. Fun class, learned to be more comfortable responding to
+Canvas Questions. I was scared that people would think I'm stupid (?)(for some
+reason) when I responded to questions. Not really sure why, I suppose I just
+have a fear of not being good enough for people. I got to analyse Eggman's
+Announcement from the Sonic Adventure 2 Fandub by Snapcube as my final, so
+that was really cool.

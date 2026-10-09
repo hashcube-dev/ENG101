@@ -1,0 +1,11 @@
+#+ODT_STYLES_FILE: ~/Documents/ENG101/mla.ott
+#+OPTIONS: author:nil date:nil title:nil toc:nil
+
+* {{{author}}}
+
+* {{{instructor}}}
+
+* {{{class}}}
+
+* {{{date(%d %B %Y)}}}
+#+ODT: <text:p text:style-name="Title"><text:title></text:title></text:p>

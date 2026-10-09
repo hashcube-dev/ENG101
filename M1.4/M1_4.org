@@ -1,0 +1,170 @@
+#+title: M1.4 Literacy Narrative Graphic Organizer
+#+author: Mads Albrecht
+#+date: <2026-09-28 Mon>
+#+ODT_STYLES_FILE: "../test.odt"
+
+* Part 1: Brainstorming Your Literacy Moments
+
+*Directions*: Think about significant experiences you've had with reading,
+writing, or language. List at least 3-5 moments below
+
+| Literacy Moment                                                   | When/Where did this happen?                     | Why was it significant?                                                |
+|-------------------------------------------------------------------+-------------------------------------------------+------------------------------------------------------------------------|
+| 1. Starting to journal and write some poetry                      | Happened in December of 2025 when I was at home | It helped me get feelings into writing                                 |
+| 2. Taking Oral Communication @ STLCC                              | Happened Spring of 2026 mostly at home          | Helped me learn to be comfortable writing my thoughts for other people |
+| 3. Conlanging (creating a conlang {constructed language}) for fun | 2021-Present I suppose                          | It got me to think deeper about how language works                     |
+| 4. Learning about Emacs Org Mode                                  | Like a few days ago                             | It's a really clean way to write things down                           |
+| 5.                                                                |                                                 |                                                                        |
+
+- Chosen Event :: Conlanging for fun
+
+* Part 2: Developing Your Chosen Moment
+
+** The Basic Story
+
+*** *What happened?* (Summarize the event in 2-3 sentences)
+
+- Came up with a script for pronounciation
+- Evolved into a language
+- Sort of kinda dead now, but I still think about it
+
+*** *Who was involved?* (List the key people/characters)
+
+- Myself         :: Creator of Gamish (the conlang)
+- ZeWei          :: Creates conlangs, more of an influence than a character
+- human1011      :: Linguistics content creator, more of an influence than a character 
+- Etymology Nerd :: Linguistics content creator, more of an influence than a character
+
+*** *Where and when did this take place?* (Setting details)
+
+Over the span of several years
+
+* Part 3: Narrative Structure Planning
+
+** Beginning (Introduction/Hook)
+
+*** How will you draw readers into your story?
+- [ ] Start with a vivid scene
+- [x] Begin with dialogue -- Dialogue in Gamish(?)
+- [ ] Open with a reflection
+- [ ] Other: _=___________________=_
+
+*** What background information do readers need?
+
+- My name gets mispronounced constantly
+  - =/ɒlbɹaɪt/=
+  - =/ɒlbɹɪkt/=
+  - Correct pronounciation is =/ɒlbɹɛkt/=
+- I wanted a way to denote pronounciation
+  - I did not know about the IPA at the time
+
+** Middle (Rising Action/Conflict)
+
+*** What was the challenge, conflict, or turning point?
+
+- I started to want a general language that made more sense than English
+- Used old script to write new language
+- I enjoyed creating the language and learning how language works
+
+*** What specific scenes or moments will you describe in detail?
+
+**** Scene 1:
+
+- The First Iteration
+  - Very English based
+  - No coherent grammar
+  - Very loose
+
+**** Scene 2:
+
+- Romanization of Gamic Script
+  - Changed many letters of the Gamic Script to more closely represent latin
+    characters
+  - More strict on grammar rules
+  - Compound words were preferred to loanwords
+
+**** Scene 3:
+
+- Gamish Now
+  - Don't think about it often, but sometimes I remember it
+  - Has many cool grammar features
+    - Every word is a noun by default (some rare exceptions)
+    - Verb conjugation is really powerful
+      - vórk        =    work
+	- (the act of doing work)
+      - vórkén      = I  work
+	- (I do the act of work)
+      - vórkénàén   = I  work on myself
+	- (I do the act of work and apply it to myself)
+      - vórkénàét   = I  work on you
+	- (I do the act of work and apply it to you)
+      - vórkésàén   = It works on me
+	- (Something/Someone does the act of work and applies it to myself)
+      - pàvórkésàén = It worked on me
+	- (Something/Someone has done the act of work and applied it to myself)
+    - Some English influence, but also influence from other languages.
+      - The word /of/ being /él/ was parallel thinking with Esparanto
+      - The word for human as /néméß/ came from a mishearing of the Hebrew
+        word for soul
+
+** End (Resolution/Reflection)
+
+*** How did this experience resolve or conclude?
+
+It's still somewhat ongoing, but it somewhat concluded as I got older and
+started to focus more on school
+
+*** What did you learn or how did you change?
+
+I got a deeper understanding of linguistics and how language works
+
+* Part 4: Sensory Details & Show, Don't Tell
+
+** Choose one key scene from your narrative and brainstorm sensory details:
+
+| Sense                                 | Details from your scene                                             |
+|---------------------------------------+---------------------------------------------------------------------|
+| Sight (What did you see?)             | Gamic Script, other conlangs                                        |
+| Sound (What did you hear?)            | Other conlangs being created/spoken, my attempts at speaking Gamish |
+| Touch (What did you feel physically?) | Pencil writing the symbols, keyboard noting things down             |
+| Smell (What did you smell?)           | Uhhhhh... Pencil graphite???                                        |
+| Taste (If applicable)                 | N/A                                                                 |
+
+* Part 5: Reflection & Significance
+
+** Why does this literacy moment matter to you?
+
+It helped me grasp a better understanding of linguistics and language as a whole
+
+** How did this experience shape your relationship with reading, writing, or language?
+
+It helped me understand English at a deeper level
+
+** What larger insight or theme emerges from this experience?
+
+Thinking about how language, or really just anything for that matter, is
+created can help further your understanding of it
+
+*** Examples
+- The power of storytelling
+- Overcoming obstacles
+- Finding your voice
+- The role of mentors
+- Cultural identity through language
+
+* Part 6: Audience & Purpose
+
+** Who is your audience?
+
+Professor
+
+** What do you want your readers to understand or feel after reading your narrative?
+
+My experience working with language
+
+* Part 7: Working Title Ideas
+
+** Brainstorm 2-3 possible titles for your literacy narrative:
+1. Language In Progress
+2. How I Accidentally Made a Language
+3.

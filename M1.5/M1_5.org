@@ -1,0 +1,90 @@
+#+title: M1.5 BBox Literacy Narrative Rough Draft Feedback
+#+author: Mads Albrecht
+#+ODT_STYLES_FILE: "../template.ott"
+
+Language is a very complex topic to learn about and consider. I've been
+thinking about a conlang I created a while back, and how it influenced my
+understanding of language. It all started a while back in around 2021. For
+context, my last name is not hard to pronounce, but some people mess it up
+anyway. I wanted a way to easily convey pronounciation. At the time, I was in
+6th grade and I had no idea what an the IPA was, and so, the Gamic Script was
+thought into existence. This system had worked out very well, but there was
+another problem I could not ignore. Over time, I kept seeing inconsistencies
+in English spelling and pronounciation that I wanted to solve. So, Gamic
+Script became the official writing system of Gamish! Through my time creating
+and experimenting with language, I learned many important concepts about
+language in general that I could use to further my understanding of other
+languages such as English. Learning the fundementals of how language works by
+creating a language from scratch was an excellent way to further my
+understanding of language as a whole, including English. 
+
+The first iteration of Gamish was very much English like in nature. Many words
+were just loan words of already existing words in English. There also was not
+a consistent grammar structure. I was very much making things up as I went,
+not really noting things down. It turned out to be just as disorganized as
+English, if not more disorganized. I had mostly quit working on it, as it
+wasn't where I wanted it to be. But, some time later, I had come across many
+content creators such as ZeWei, human1011, and Etymology Nerd, who all focused
+on linguistics and language as a whole. As I watched these creators talk so
+passionately about linguistics, it had rekindled my own passion. These
+creators had inspired me to rework my language and improve it. I had gathered
+a massive amount of information on linguistics and language, which led me to
+realize that I had a lot of work to do in order to refactor my language. Many
+facets of my language were undefined or hadn't been considered. The reason why
+these parts were missing from the equation was because I simply did not know
+about them, as I had not gone very deep into linguistics or language. At the
+time, I did not even know what a conlang was. So, with my goal set to refactor
+my language, I got to work, scribbling notes about all of the intricacies of
+language that I had missed and would need to implement and fix. After many
+hours and days while at school and outside of school, I had a new iteration
+that was cleaner and more sophisticated than before.  
+
+The next iteration featured a revised script that loo ed less like ancient
+runes and more like the latin alphabet we know today. There were fewer jagged
+lines, more curves, ambiguous letters were made out to be distinct. I had used
+my then favorite font, JetBrains Mono, for designing the new script. I had set
+in stone 34 letters for the new script, 11 vowels, 18 consonants, and 5 "blend
+letters." The blend letters were called blend letters because they had the
+sounds of English blended sounds. The sounds were th, sh, ng, ch, and xh, the
+final two being standalone characters whereas the former three were based off
+of other letters (t, s, and n, respectively). These 34 letters have stayed
+consistent through the language's future evolutions. There were also more
+consistent sentence rules: Subject Verb Object, Preceeding Adjective. By this
+time I had learned about things like the IPA, Sentence Order, and various
+other parts of language. This was already a huge step in the creation of the
+language, but there were still many inconsistencies and oddities in the
+language. The next steps would fix many of the inconsistencies that I was
+unsatisfied with. After many hours of rework, watching many videos about
+linguistics and conlang creation, I had finally brought the language to a
+state that I was very content with. 
+
+The final iteration where Gamish stands now has many things defined. Almost
+all words are nouns, unless a suffix is placed on them. The suffix also
+defines who/what is doing that action. There are prefixes for determining
+tense with an explicit future tense unlike in English. There was also a very
+cool feature where you could reverse the word for "of" to invert the
+relationship between two things. The phrase /hàlà él wàxér/ (god of water) can
+be transformed into /hàlà lé wàxér/ (water of god) which can be used for some
+phrases like /hàlà él wàxér lé wàxér/ (water of god of water). This has some
+potential for some very neat word play and possibly some very beautiful
+poetry. This is the final iteration of Gamish, as I don't tend to work on it,
+as I have been more focused on my academics. Despite this, learning to create
+a language has been extraordinarily helpful by providing concepts that I can
+then apply to other languages like English. 
+
+Although I don't typically think about it, Gamish was crucial to helping
+further my understanding of language. Learning about how language works at a
+low level can help you understand and appreciate the higher level concepts.
+This philosophy also appears in programming, as understanding many of the low
+level concepts of programming such as memory allocation, system calls, garbage
+collection, static analysis and other such concepts breeds an understanding
+and appreciation for features of high level language. I believe that everyone
+should learn the low level fundementals of language, and that a fun and
+exciting way to do so is to try creating a language from scratch, and
+iterating on it, learning the low level concepts of language, to ultimately
+appreciate the power that language provides. I was able to learn, not just
+that "I go" and "She goes" are correct, but the underlying reason why they are
+correct. It is a safe bet to say that Gamish has changed the way I think about
+language on a daily basis, to a greater extent than I could imagine. Even to
+this day, I still write my name on papers using the script I theorized years
+ago, and I will use it for many years afterward.
