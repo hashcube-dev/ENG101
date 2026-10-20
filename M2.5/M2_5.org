@@ -1,0 +1,37 @@
+#+title: M2.3 BBox Profile Essay Topic Choice
+#+author: Mads Albrecht
+#+ODT_STYLES_FILE: ../template.ott
+
+* Places to consider
+
+# vale Google.Headings = NO
+** Mehlville High School
+# vale Google.Headings = YES
+
+The high school I attend.
+
+# vale Google.Headings = NO
+** Grant's View Library
+# vale Google.Headings = YES
+
+Quiet place to get reading or other work done and find new books to read. Many
+books on programming, a field that I am pursuing. It has a rather cozy
+atmosphere and is a quaint place to read or work on other projects.
+
+# vale Google.Headings = NO
+** Suson Park
+# vale Google.Headings = YES
+
+Nice park to go to. It's free too.
+
+# vale Google.Headings = NO
+** Kennedy Rec. Center
+# vale Google.Headings = YES
+
+Nice view of the sunrise.
+
+* My final decision
+- Grant's View Library
+
+Grant's View. I am going to go there today because the rough draft is due
+tomorrow and I want to work on being more timely with my assignments

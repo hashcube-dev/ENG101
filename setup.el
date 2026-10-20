@@ -1,3 +1,5 @@
+; -*- lexical-binding: t -*-
+
 ;;; Evaluating this file sets up an org mode hook that wraps words at 78
 ;;; characters like how email wraps words at 78 characters. Also gives the
 ;;; function `wrap-like-email' which can be run interactively to make any
