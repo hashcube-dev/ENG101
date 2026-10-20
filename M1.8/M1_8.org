@@ -1,6 +1,6 @@
 #+title: Learning Low-Level Language Logic By Creating Conlangs
 #+author: Mads Albrecht
-#+date: <2026-10-06>
+#+date: <2026-10-09>
 #+MACRO: instructor Dr. Todd Rohman
 #+MACRO: class College Composition I
 #+INCLUDE: ../mla.org

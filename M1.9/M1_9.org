@@ -1,0 +1,20 @@
+#+title: M1.9 Module 1 Reflection: Key Takeaways
+#+author: Mads Albrecht
+#+ODT_STYLES_FILE: ../template.ott
+
+I learned that I still prefer writing in plain-text. I had to figure out a few
+technical details first (exporting Org Mode as DOCX, Grammar/Style Checking,
+MLA Formatting, ...), but after solving these problems I didn't have to worry
+about anything other than just writing. I didn't have to fiddle with any
+styling or put my words into an external program just to check my grammar or
+spelling. I could use the same program I use for writing code to write my
+thoughts. This was especially useful as I am intimately familiar with Vim
+bindings to the point where I often use them in editors that don't have Vim
+bindings like Google Docs or LibreOffice Write. Writing stopped feeling like a
+daunting task, and more like a hobby that I enjoy. I feel a sense of comfort
+that I haven't felt when writing in the past. Maybe it's the font, maybe it's
+the Catppuccin color scheme, maybe it's the Vim bindings, maybe it's a
+combination of these factors that makes me feel comfortable to be able to just
+start writing without a worry in my mind. Regardless, I know for certain
+that I am going to be using Org Mode and Emacs for a long time after this
+class is over. 
