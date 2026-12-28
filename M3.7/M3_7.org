@@ -1,0 +1,33 @@
+#+title: Groceries, the Idea vs. Groceries, the Man
+#+author: Mads Albrecht
+#+date: <2026-11-11>
+#+macro: instructor Dr. Todd Rohman
+#+macro: class College Composition I
+#+bibliography: "./sources.bib"
+#+cite_export: csl ../mla.csl
+#+include: "../mla.org"
+
+The Cost of Convenience is about the work that goes on behind the counter
+at the grocery stores people use every day. Unfortunately, most of the work
+being done behind the counter, isn't great for the humans involved. The
+conditions that many workers face are not ideal as well as being dangerous and
+even possibly unsafe to say the least. The author mentions that truckers that
+transport goods, are "designed to be worn to failure." [cite:@slog] Let's
+explore some more of this interesting piece of writing that goes into the
+specifics of the work that goes on behind the counter at the grocery stores
+people use every day. Perchance.
+
+A rhetorical choice I want to take a look at is Lorr's flipping of the common
+phrase "you are what you eat," instead opting that, "It's not that we are what
+we eat, it's that we eat the way we are." [cite:@slog] This is a very
+powerful, bold, exquisite, brilliant, intriguing, clever, witty, and powerful,
+as it not only states his position in a clever and witty way, but also alludes
+to where he stands on the matter at hand in a rather witty and clever way.
+Another rhetorical choice I want to take a look at is Lorr stating that the
+grocery supply chain an "interconnected network of human beings working on
+other humans' behalf." [cite:@slog] this statement is stating that Lorr
+believes that the humans that use the system are employing a network that
+happens to be filled with beings that coincidentally appear to be human in
+nature. Perchance.
+
+#+print_bibliography: 

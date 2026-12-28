@@ -1,0 +1,54 @@
+#+title: You're Absolutely Right: Convenience Over Correctness in Classrooms
+#+author: Madeline Albrecht
+#+date: <2026-12-04>
+#+macro: instructor Dr. Todd Rohman
+#+macro: class College Composition I
+#+bibliography: "./sources.bib"
+#+cite_export: csl ../mla.csl
+#+include: "../mla.org"
+
+I'm sure you've heard this catchphrase a million times from an AI (more
+specifically, a Large Language Model, or LLM) whenever you correct it on
+something. This brings up an excellent question: Why didn't it just say the
+right thing? Well, that has a complex answer, but it boils down to the fact
+that LLMs is simply a statistical model that is trained to be certain about
+its output, even if said output is incorrect. This now leads to another
+question: Why is AI being put *EVERYWHERE*? It's on your phone, it's on your
+computer, it's on your service calls to the store, and -- most interestingly
+-- in schools. That last point is puzzling, as just a few years ago students
+were shunned for using ChatGPT to write their essays. Now, in 2026, English
+professors are making students learn how to use AI as part of their
+curriculum. What changed? Is it actually worth using? Let's begin.
+
+LLMs have seen wide adoption everywhere, including the classroom, because of
+one fact: most humans are lazy. We like to take the easy out whenever
+possible. AI Companies have started to take advantage of every inconvenience
+we have. A paper on the factors influencing faculty decision making says,
+"faculty attitudes toward GenAI adoption are shaped by perceived ease of use
+and usefulness, with willingness to integrate these tools often depending on
+confidence and understanding." [cite:@Dilinika2026] With teaching being a
+rather difficult job, teachers sought ways to make their lives easier for no
+percieved cost. It's a big win for teachers! Coming up with lesson plans is as
+easy as typing a few sentences, a study guide can be made from a phone, the
+whole curriculum can be generated without lifting a finger.
+
+Is it actually helpful? Nope! Since LLMs are statistical models, they can
+only regurgitate frankensteined pieces of literature it was fed. A paper on
+LLM utilization for editing says, "Moreover, studies suggest that GenAI
+feedback may still focus primarily on surface-level corrections rather than
+supporting deeper rhetorical development such as argumentation, coherence, and
+idea elaboration." [cite:@Zhang2026] The reason for this is, as always, LLMs
+are statistical models. They can only predict the next word in a series of
+words.
+
+This paper is entirely ~AI:0~, meaning there was absolutely no use of LLMs or
+any Generative AI in this paper whatsoever. This essay was written entirely
+within Emacs in an Org Mode Document using Bibtex citations on my Linux
+Desktop. This essay has never been fed to an LLM, at least before turning it
+in to Canvas, where my work will be scanned for LLM usage by another LLM (how
+ironic). It is my firm belief that a teacher's job is to teach. If the only
+way a teacher can teach is via an LLM, they are nothing more than a meat proxy
+for their LLM, their skills slowly beginning to atrophy until the day there is
+no need for a meat proxy, for the 1% has taken over and you are obsolete.
+
+#+print_bibliography: 
